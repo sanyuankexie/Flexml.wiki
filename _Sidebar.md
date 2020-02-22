@@ -21,7 +21,7 @@
 ## 3 高级用法
 * [与RecyclerView一起使用](https://github.com/sanyuankexie/Flexml/wiki/与RecyclerView一起使用)
 ## 4 其他
-* [模块架构](https://github.com/sanyuankexie/Flexml/wiki/模块架构)
+* [各模块职能](https://github.com/sanyuankexie/Flexml/wiki/各模块职能)
 * [FAQ](https://github.com/sanyuankexie/Flexml/wiki/FAQ)
 
 
