@@ -23,7 +23,7 @@
 * [接入Native View](https://github.com/sanyuankexie/Flexml/wiki/接入Native-View)
 ## 4 其他
 * [模块架构](https://github.com/sanyuankexie/Flexml/wiki/模块架构)
-* [FAQ]()
+* [FAQ](https://github.com/sanyuankexie/Flexml/wiki/FAQ)
 
 
 
