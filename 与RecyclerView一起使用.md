@@ -1,4 +1,4 @@
-如果你要在RecyclerView中使用，你应该这么写。
+如果你要在RecyclerView中使用，你的Adapter应该这么写。
 ```kotlin
             override fun onBindViewHolder(
                     holder: HostingViewHolder,
