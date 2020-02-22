@@ -18,7 +18,7 @@
 * [if](https://github.com/sanyuankexie/Flexml/wiki/if)
 ### 事件
 * [发送事件到native](https://github.com/sanyuankexie/Flexml/wiki/发送事件到native)
-* [刷新页面和发送Http请求]()
+* [布局事务]()
 ### 内置函数
 * [使用本地资源和渐变色]()
 * [pt与dp、sp之间的转换]()
