@@ -16,6 +16,13 @@
 	        implementation 'com.github.sanyuankexie.Flexml:litho:0.3.0'
 	}
 ```
+ 
+然后找个地方初始化。
+```
+LithoBuildTool.init(context)
+//注：上面的代码是kt写的，如果是在java中,应该这么来
+LithoBuildTool.INSTANCE.init(context);
+```
 
 接下来你需要从json中解析得到`com.guet.flexbox.TemplateNode`，这玩意是未绑定数据的模板文件，由模板编译器编译得到（模板编译器与Intellij插件打包在一起发布），使用Gson和FastJson都可以顺利完成解析。
 
