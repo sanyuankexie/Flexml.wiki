@@ -5,7 +5,7 @@ var是一个text类型的属性，用于描述在for中所使用的临时变量�
 <Flex>
   <for var="index" from="0" to="3">
     <Text text="${items[index]}"/>
-  <foreach/>
+  <for/>
 <Flex/>
 ```
 上面的代码会被展开成。
