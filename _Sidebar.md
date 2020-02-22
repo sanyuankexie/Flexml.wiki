@@ -4,8 +4,8 @@
 ## Dsl指北
 ### 组件
 * [Dsl基础](https://github.com/sanyuankexie/Flexml/wiki/Dsl基础)
-* [Flex]()
-* [Stack]()
+* [Flex](https://github.com/sanyuankexie/Flexml/wiki/Flex)
+* [Stack](https://github.com/sanyuankexie/Flexml/wiki/Stack)
 * [Image]()
 * [Text]()
 * [Scoller]()
