@@ -3,7 +3,7 @@
 * [集成SDK](https://github.com/sanyuankexie/Flexml/wiki/集成SDK)
 ## Dsl指北
 ### 组件
-* [通用属性和dsl基础](https://github.com/sanyuankexie/Flexml/wiki/通用属性和dsl基础)
+* [dsl基础](https://github.com/sanyuankexie/Flexml/wiki/通用属性和dsl基础)
 * [Flex]()
 * [Stack]()
 * [Image]()
