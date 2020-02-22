@@ -20,7 +20,7 @@
 ### 内置函数
 * [使用本地资源和渐变色]()
 * [pt与dp、sp之间的转换]()
-* [其他内置函数]
+* [其他内置函数]()
 ## 高级用法
 * [与RecyclerView一起使用](https://github.com/sanyuankexie/Flexml/wiki/与RecyclerView一起使用)
 ## 其他
