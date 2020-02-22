@@ -15,7 +15,7 @@ xxx2="abcdef"
 ```
 以上两种情况都是字面值，可以被对应类型的属性解析（value或text）
 
-但是如果你想在布局中使用逻辑判断或内置函数，则必须使用`${}`包围表达式，例如：
+但是如果你想在布局中使用传入TemplatePage中data的值、逻辑判断或内置函数，则必须使用`${}`包围表达式，例如：
 ```
 borderRightTopRadius="${(index*3+2)==2?10:0}"
 borderRightBottomRadius="${(index*3+2)==(images.size()-1)?10:0}"
