@@ -12,8 +12,8 @@
 * [Scoller](https://github.com/sanyuankexie/Flexml/wiki/Scroller)
 * [Banner](https://github.com/sanyuankexie/Flexml/wiki/Banner)
 ### 逻辑标签
-* [for]()
-* [foreach]()
+* [for](https://github.com/sanyuankexie/Flexml/wiki/for)
+* [foreach](https://github.com/sanyuankexie/Flexml/wiki/foreach)
 * [when](https://github.com/sanyuankexie/Flexml/wiki/when)
 * [if](https://github.com/sanyuankexie/Flexml/wiki/if)
 ### 事件
