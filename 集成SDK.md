@@ -17,7 +17,7 @@
 	}
 ```
 
-接下来你需要从json中解析得到`com.guet.flexbox.TemplateNode`，这玩意是未绑定数据的模板文件，由模板编译器编译得到（[模板编译器与Intellij插件一起发布，请参考插件页面](https://github.com/sanyuankexie/Flexml/blob/master/intellij-plugin/README.md)），使用Gson和FastJson都可以顺利完成解析。
+接下来你需要从json中解析得到`com.guet.flexbox.TemplateNode`，这玩意是未绑定数据的模板文件，由模板编译器编译得到（模板编译器与Intellij插件打包在一起发布），使用Gson和FastJson都可以顺利完成解析。
 
 ```kotlin
 package com.guet.flexbox
