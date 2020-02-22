@@ -2,7 +2,6 @@
 * [环境配置](https://github.com/sanyuankexie/Flexml/wiki/环境配置)
 * [集成SDK](https://github.com/sanyuankexie/Flexml/wiki/集成SDK)
 ## Dsl
-[Dsl基础]()
 ### 组件
 * [通用属性]()
 * [Flex]()
