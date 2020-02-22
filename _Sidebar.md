@@ -6,7 +6,7 @@
 * [Dsl基础](https://github.com/sanyuankexie/Flexml/wiki/Dsl基础)
 * [Flex](https://github.com/sanyuankexie/Flexml/wiki/Flex)
 * [Stack](https://github.com/sanyuankexie/Flexml/wiki/Stack)
-* [Image]()
+* [Image](https://github.com/sanyuankexie/Flexml/wiki/Image)
 * [Text]()
 * [Scoller]()
 * [Banner]()
