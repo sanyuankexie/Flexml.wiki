@@ -60,7 +60,7 @@ onClick="${()->{pageContext.refresh().with(()->{clicked1=!clicked1}).with(()->{c
 ```
 onClick="${()->{pageContext.refresh().with(()->{clicked=!clicked}).send('github.com').commit()}}"
 ```
-native中的事件监听器会收到你发送的事件内容，详见[发送事件到native]()。
+native中的事件监听器会收到你发送的事件内容，详见[发送事件到native](https://github.com/sanyuankexie/Flexml/wiki/发送事件到native)。
 ### clickUrl
 text类型，点击该组件时向native发送的url信息，可用于执行跳转逻辑。但是只有当onClick不存在时，它才生效。
 ### onVisible
