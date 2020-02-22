@@ -1,4 +1,4 @@
-### 属性的类型
+## 属性的类型
 flexml中的属性类型分为以下几种：
 * text 也就是字符串
 * value 可以是浮点和整数（使用一个float存储）
@@ -8,10 +8,20 @@ flexml中的属性类型分为以下几种：
 * event 事件的回调函数
 * typed 特殊类型
 
+同时所有的属性又分为字面值和表达式两种情况。
+```
+xxx1="123456"
+xxx2="abcdef"
+```
+以上两种情况都是字面值，可以被对应类型的属性解析（value或text）
 
+但是如果你想在布局中使用逻辑判断或内置函数，则必须使用`${}`包围表达式，例如：
+```
+borderRightTopRadius="${(index*3+2)==2?10:0}"
+borderRightBottomRadius="${(index*3+2)==(images.size()-1)?10:0}"
+```
+## 通用属性
 通用属性指的是所有组件都支持的属性。
-
-
 ### visibility
 enum类型，支持visible、invisible和gone与Android中的定义类似，不再赘述。
 ### width、height、minWidth、maxWidth、minHeight、maxHeight
@@ -62,7 +72,7 @@ send是一个可变参函数，可以发送任意数量的数据。
 
 **注意**：当在实时预览时，布局每刷新一次就会曝光一次，如果不关闭自动刷新，那就会一直疯狂触发曝光函数。
 
-### 也可以看看
+## 相关资料
 关于flexbox的相关内容，你还可以看看**阮一峰**大神的博客[《Flex 布局教程：语法篇》](https://www.ruanyifeng.com/blog/2015/07/flex-grammar.html)。
 
 flexml的属性不使用中划线，与html略有不同，但和RN相似，例如在html中的flex-grow在flexml中就是flexGrow，但是其对应的值和意思不变。
