@@ -71,6 +71,11 @@ onVisible="${()->{pageContext.send(viewDataObj1,viewDataObj2,viewDataObj3)}}"
 send是一个可变参函数，可以发送任意数量的数据。
 
 **注意**：当在实时预览时，布局每刷新一次就会曝光一次，如果不关闭自动刷新，那就会一直疯狂触发曝光函数。
+### background
+text类型，background支持三种显示：
+* `background="#ffffffff"` 将显示纯色。
+* `background="https://www.google.com/xxxx.png"` 将显示异步加载的图片。
+* `background="${gradient:linear('l2r','#6200ea','#d500f9')}"` 将显示渐变色。至于为什么要加`${}`请看[使用本地资源和渐变色](https://github.com/sanyuankexie/Flexml/wiki/使用本地资源和渐变色)。
 
 ## 相关资料
 关于flexbox的相关内容，你还可以看看**阮一峰**大神的博客[《Flex 布局教程：语法篇》](https://www.ruanyifeng.com/blog/2015/07/flex-grammar.html)。
