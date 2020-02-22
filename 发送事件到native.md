@@ -13,7 +13,7 @@ hostingView.pageEventListener = object : HostingView.PageEventListener{
 
 当你在布局中编写形如下面的代码：
 ```
-onClick="${()->{pageContext.send('http://www.google.com',dataObj1,dataObj2)}}"
+onClick="${()->{pageContext.send('link://jump.to.other.page',dataObj1,dataObj2)}}"
 ```
 并且对应事件被触发时。你可以在native的HostingView.PageEventListener中收到这些数据。
 
@@ -29,4 +29,4 @@ onClick="${()->{pageContext.send('http://www.google.com',dataObj1,dataObj2)}}"
                 values: Array<out Any?>?
         )
 ```
-值得注意的是onEventDispatched不区分事件类型和来源，所以需要您在send时自己发送对应的标记供native识别，如上面send调用中的第一个参数`'http://www.google.com'`。
+值得注意的是onEventDispatched不区分事件类型和来源，所以需要您在send时自己发送对应的标记供native识别，如上面send调用中的第一个参数`'link://jump.to.other.page'`。
