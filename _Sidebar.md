@@ -13,7 +13,7 @@
 * [Banner](https://github.com/sanyuankexie/Flexml/wiki/Banner)
 ### 逻辑标签
 * [for]()
-* [when]()
+* [when](https://github.com/sanyuankexie/Flexml/wiki/when)
 * [if](https://github.com/sanyuankexie/Flexml/wiki/if)
 ### 事件
 * [发送事件到native]()
