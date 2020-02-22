@@ -16,8 +16,7 @@
 * [if]()
 ### 事件
 * [发送事件到native]()
-* [改变数据并刷新页面]()
-* [发送http请求]()
+* [刷新页面和发送Http请求]()
 ## 高级用法
 * [与RecyclerView一起使用](https://github.com/sanyuankexie/Flexml/wiki/与RecyclerView一起使用)
 ## 其他
