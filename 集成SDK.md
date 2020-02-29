@@ -1,3 +1,4 @@
+## 集成
 添加到你的根build.gradle。
 
 ```
@@ -45,3 +46,7 @@ TemplatePage.create(c)
 ```kotlin
 hostingView.templatePage = yourTemplatePage
 ```
+## 包体积影响
+* 如果没有RN和Glide增加1.5M
+* 如果有Glide减少400kb
+* 如果有RN减少250kb（RN依赖yoga）
