@@ -5,6 +5,7 @@
 		repositories {
 			...
 			maven { url 'https://jitpack.io' }
+                        maven { url "http://repository.atricore.org/m2-release-repository" }
 		}
 	}
 ```
