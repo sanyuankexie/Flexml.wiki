@@ -15,7 +15,7 @@
 
 ```
 	dependencies {
-	        implementation 'com.github.sanyuankexie.Flexml:litho:0.3.0'
+	        implementation 'com.github.sanyuankexie.Flexml:litho:0.3.2'
 	}
 ```
  
